@@ -1,0 +1,63 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>АртМастер — рекламная мастерская в Саранске</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--acc:#e45735;--acc2:#f0b33d;--dark:#182635;--bg:#f2f1ed;--ink:#18212b;--mut:#6d675f;--line:#e3ddd3}
+*{box-sizing:border-box;margin:0;padding:0}body{font:16px/1.55 Inter,sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+h1,h2,h3,.logo{font-family:"Unbounded",sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.08;text-transform:none}
+.w{max-width:1240px;margin:0 auto;padding:0 32px}
+.top{background:var(--dark);color:#cfc9c0;font-size:14px}.top .w{display:flex;justify-content:space-between;gap:20px;padding-top:9px;padding-bottom:9px}
+header .w{display:flex;align-items:center;gap:34px;padding-top:18px;padding-bottom:18px}
+.logo{font-size:26px;line-height:1}.logo small{display:block;font:600 11px Inter;letter-spacing:.16em;color:var(--mut);text-transform:uppercase;margin-top:5px}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px;margin-left:auto}
+.tel{font-weight:700;font-size:17px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--acc);color:#fff;font-weight:700;padding:16px 28px;border-radius:10px;border:0;font-size:16px;cursor:pointer;text-align:center}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.hero .w{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;padding-top:28px;padding-bottom:70px}.hero .w>*{min-width:0}
+.kick{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+h1{font-size:52px;margin:16px 0 20px}h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:18px;color:var(--mut);max-width:520px}
+.price{display:flex;align-items:baseline;gap:10px;margin-top:24px}.price b{font-family:"Unbounded";font-size:32px}.price span{color:var(--mut)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hi{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:250px 210px;gap:12px}.hi img{width:100%;height:100%;object-fit:cover;border-radius:16px}.hi img:first-child{grid-row:span 2}
+.strip{background:var(--dark);color:#f1ebe2}.strip .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:28px 22px 28px 0}.strip b{font-family:"Unbounded";font-size:23px;display:block;margin-bottom:4px;font-weight:600}.strip span{color:#b8afa3;font-size:14px}
+section{padding:86px 0}.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.sh h2{font-size:38px}.sh p{color:var(--mut);max-width:440px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:36px}.cats div{background:var(--bg);border-radius:16px;padding:24px}.cats h3{font-size:19px;margin-bottom:6px}.cats p{color:var(--mut);font-size:15px}.cats b{display:block;margin-top:12px;font-family:"Unbounded";font-size:22px;color:var(--acc)}
+.pl{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.pr{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}.pr small{display:block;color:var(--mut);font-size:14px}.pr b{white-space:nowrap}
+.note{color:var(--mut);font-size:14px;margin-top:16px}
+.gal{background:var(--bg)}.gg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gg img{width:100%;height:300px;object-fit:cover;object-position:50% 30%;border-radius:14px}.gg figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.sp{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.sp>*{min-width:0}.sp img{width:100%;height:440px;object-fit:cover;border-radius:16px}
+.sp h2{font-size:38px;margin:12px 0 24px}.li{display:grid;gap:16px}.li div{display:flex;gap:16px}.li i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--acc);margin-top:8px}.li b{display:block;font-size:18px}.li span{color:var(--mut)}
+.ct{background:var(--dark);color:#fff}.cg{display:grid;grid-template-columns:1fr 430px;gap:56px}.cg>*{min-width:0}.ct h2{font-size:38px;margin:12px 0 26px}.ct .kick{color:var(--acc2)}
+.cl div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}.cl span{color:#b8afa3}.cl b{text-align:right}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:30px}form h3{font-size:22px;margin-bottom:6px}label{display:block;font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 6px}
+input,select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fbf9f5}form .btn{width:100%;margin-top:18px}
+footer{padding:22px 0;color:var(--mut);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:16px}
+@media(max-width:900px){.w{padding:0 16px}.top,nav{display:none}header .w{padding-top:12px;padding-bottom:12px;gap:12px}.logo{font-size:21px}.tel{margin-left:auto;font-size:15px}
+.hero .w{grid-template-columns:1fr;gap:24px;padding-top:4px;padding-bottom:44px}.hi{order:-1;grid-template-rows:160px 130px;gap:8px}.hi img{border-radius:12px}
+h1{font-size:32px;margin:12px 0 14px}.lead{font-size:16px}.price{display:block}.price span{display:block}.price b{font-size:26px}.cta .btn{flex:1 1 100%}
+.strip .w{grid-template-columns:1fr 1fr}.strip div{padding:16px 10px 16px 0}.strip b{font-size:18px}.strip span{font-size:13px}
+section{padding:54px 0}.sh{display:block;margin-bottom:22px}.sh h2,.sp h2,.ct h2{font-size:27px}.sh p{margin-top:8px}
+.cats{grid-template-columns:1fr 1fr;gap:10px}.cats div{padding:16px}.cats h3{font-size:16px}.cats p{font-size:14px}.cats b{font-size:18px}
+.pl{grid-template-columns:1fr}.pr{font-size:15px;padding:13px 0}
+.gg{grid-template-columns:1fr 1fr;gap:10px}.gg img{height:170px}.gg figure:first-child{grid-column:span 2}.gg figure:first-child img{height:230px}
+.sp{grid-template-columns:1fr;gap:26px}.sp img{height:240px}.cg{grid-template-columns:1fr;gap:30px}form{padding:22px}.cl div{font-size:15px}footer .w{display:block}}
+</style></head><body>
+<div class="top"><div class="w"><span>Саранск · Советская, 84а к2</span><span></span></div></div>
+<header><div class="w"><a class="logo" href="#">АртМастер<small>рекламная мастерская · Саранск</small></a><nav><a href="#gallery">Работы</a><a href="#about">О мастерской</a><a href="#contacts">Контакты</a></nav><a class="tel" href="tel:+78342234440">+7 (834) 223-44-40</a></div></header>
+<div class="hero"><div class="w"><div><div class="kick">Вывески · печать · оформление</div><h1>Вывески, печать и <em>оформление</em></h1><p class="lead">Рекламная мастерская в Саранске: вывески, широкоформатная и интерьерная печать, брендирование транспорта, полиграфия и сувенирная продукция.</p>
+
+<div class="cta"><a class="btn" href="#contacts">Обсудить заказ</a><a class="btn o" href="tel:+78342234440">+7 (834) 223-44-40</a></div></div>
+<div class="hi"><img src="web/01.jpg" alt=""><img src="web/03.jpg" alt=""><img src="web/05.jpg" alt=""></div></div></div>
+<div class="strip"><div class="w"><div><b>01</b><span>Вывески</span></div><div><b>02</b><span>Печать</span></div><div><b>03</b><span>Оформление</span></div><div><b>5,0</b><span>рейтинг · 7 отзывов в 2ГИС</span></div></div></div>
+<section id="prices"><div class="w"><div class="sh"><h2>Направления работы</h2><p>Вывески, печать и оформление под ключ.</p></div><div class="cats"><div><h3>Вывески</h3><p>Вывески и световые баннеры.</p></div><div><h3>Печать</h3><p>Широкоформатная, интерьерная и УФ-печать; полиграфическая продукция.</p></div><div><h3>Оформление</h3><p>Брендирование транспорта, сувенирная продукция, дизайн для шкафов-купе и кухонных фартуков.</p></div></div></div></section><section class="gal" id="gallery"><div class="w"><div class="sh"><h2>Работы АртМастера</h2><p>Фото из сообщества мастерской: брендирование, баннеры и печатная работа.</p></div>
+<div class="gg"><figure><img src="web/01.jpg" alt=""><figcaption>Брендирование грузового автомобиля</figcaption></figure><figure><img src="web/02.jpg" alt=""><figcaption>Баннер на объекте</figcaption></figure><figure><img src="web/03.jpg" alt=""><figcaption>Наружный баннер</figcaption></figure><figure><img src="web/04.jpg" alt=""><figcaption>Карта России из пластика с прямой печатью</figcaption></figure><figure><img src="web/05.jpg" alt=""><figcaption>Карта России · детали работы</figcaption></figure><figure><img src="web/06.jpg" alt=""><figcaption>Карта России · общий план</figcaption></figure></div></div></section>
+<section id="about"><div class="w sp"><img src="web/04.jpg" alt=""><div><div class="kick">Вывески · печать · оформление</div><h2>Три направления работы</h2>
+<div class="li"><div><i></i><p><b>Вывески</b><span>Световые баннеры и вывески.</span></p></div><div><i></i><p><b>Печать</b><span>Широкоформатная, интерьерная, УФ-печать и полиграфия.</span></p></div><div><i></i><p><b>Оформление</b><span>Брендирование транспорта и сувенирная продукция.</span></p></div></div></div></div></section>
+<section class="ct" id="contacts"><div class="w cg"><div><div class="kick">Контакты</div><h2>Связаться с АртМастером</h2>
+<div class="cl"><div><span>Адрес</span><b>Саранск, Советская улица, 84а к2, 2 этаж</b></div><div><span>Телефон</span><b>+7 (834) 223-44-40</b></div><div><span>WhatsApp / Telegram</span><b>+7 (927) 276-56-56</b></div><div><span>Email</span><b>artmassar@yandex.ru</b></div></div></div>
+<form onsubmit="return false"><h3>Расскажите, что нужно</h3><label>Имя</label><input placeholder="Как к вам обращаться"><label>Телефон</label><input placeholder="+7 (___) ___-__-__">
+<label>Интересует</label><select><option>Вывески</option><option>Печать</option><option>Оформление</option></select>
+<button class="btn">Оставить заявку</button></form></div></section>
+<footer><div class="w"><span>АртМастер · Саранск</span><span>Концепт нового сайта</span></div></footer></body></html>
