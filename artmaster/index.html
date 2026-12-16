@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>АртМастер — рекламная мастерская в Саранске</title>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{--acc:#e45735;--acc2:#f0b33d;--dark:#182635;--bg:#f2f1ed;--ink:#18212b;--mut:#6d675f;--line:#e3ddd3}
 *{box-sizing:border-box;margin:0;padding:0}body{font:16px/1.55 Inter,sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
@@ -32,7 +32,7 @@ section{padding:86px 0}.sh{display:flex;justify-content:space-between;align-item
 .ct{background:var(--dark);color:#fff}.cg{display:grid;grid-template-columns:1fr 430px;gap:56px}.cg>*{min-width:0}.ct h2{font-size:38px;margin:12px 0 26px}.ct .kick{color:var(--acc2)}
 .cl div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}.cl span{color:#b8afa3}.cl b{text-align:right}
 form{background:#fff;color:var(--ink);border-radius:18px;padding:30px}form h3{font-size:22px;margin-bottom:6px}label{display:block;font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 6px}
-input,select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fbf9f5}form .btn{width:100%;margin-top:18px}
+input,select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fbf9f5}form .btn{width:100%;margin-top:18px}form label.pd{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.4;color:var(--mut);margin-top:16px;text-transform:none;letter-spacing:0;font-weight:400}form .pd input{width:18px;height:18px;min-height:0;padding:0;margin:1px 0 0;flex:none;accent-color:var(--acc)}.pdn{font-size:12px;color:var(--mut);margin-top:8px;line-height:1.4}.pd a,.pdn a,footer a{color:inherit;text-decoration:underline}
 footer{padding:22px 0;color:var(--mut);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:16px}
 @media(max-width:900px){.w{padding:0 16px}.top,nav{display:none}header .w{padding-top:12px;padding-bottom:12px;gap:12px}.logo{font-size:21px}.tel{margin-left:auto;font-size:15px}
 .hero .w{grid-template-columns:1fr;gap:24px;padding-top:4px;padding-bottom:44px}.hi{order:-1;grid-template-rows:160px 130px;gap:8px}.hi img{border-radius:12px}
@@ -61,5 +61,5 @@ section{padding:54px 0}.sh{display:block;margin-bottom:22px}.sh h2,.sp h2,.ct h2
 <div class="cl"><div><span>Адрес</span><b>Саранск, Советская улица, 84а к2, 2 этаж</b></div><div><span>Телефон</span><b>+7 (834) 223-44-40</b></div><div><span>WhatsApp / Telegram</span><b>+7 (927) 276-56-56</b></div><div><span>Email</span><b>artmassar@yandex.ru</b></div></div></div>
 <form onsubmit="return false"><h3>Расскажите, что нужно</h3><label>Имя</label><input placeholder="Как к вам обращаться"><label>Телефон</label><input placeholder="+7 (___) ___-__-__">
 <label>Интересует</label><select><option>Вывески</option><option>Печать</option><option>Оформление</option></select>
-<button class="btn">Оставить заявку</button></form></div></section>
-<footer><div class="w"><span>АртМастер · Саранск</span><span>Концепт нового сайта</span></div></footer></body></html>
+<label class="pd"><input type="checkbox" required><span>Даю <a href="consent.html" target="_blank">согласие на обработку персональных данных</a></span></label><p class="pdn">Отправляя заявку, вы подтверждаете, что ознакомились с <a href="privacy.html" target="_blank">политикой обработки персональных данных</a>.</p><button class="btn">Оставить заявку</button></form></div></section>
+<footer><div class="w"><span>АртМастер · Саранск</span><span><a href="privacy.html">Политика обработки персональных данных</a> · Сайт не использует cookie</span></div></footer></body></html>
